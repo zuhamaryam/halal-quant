@@ -38,9 +38,7 @@ Existing research usually studies Shariah screening, factor investing, regime de
 
 ![Results Across 50 Worlds](assets/assets%20results_50_worlds.png.jpeg)
 
-### Five-Year Monte Carlo Risk
 
-![Monte Carlo Risk](assets/assets%20monte_carlo.png.jpeg)
 
 | Strategy | Sharpe | CAGR | Max Drawdown | Turnover | Win Rate vs Halal-EW |
 |---|---:|---:|---:|---:|---:|
