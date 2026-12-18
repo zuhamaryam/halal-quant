@@ -1,13 +1,71 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6B0F2B&height=130&section=header&text=Halal%20Quant&fontSize=38&fontColor=ffffff&animation=fadeIn"/>
-<p align="center"><b>Interest-Free, Shariah-Screened Portfolio System</b><br>Bayesian Shrinkage • Regime Filtering • Accelerated Gradient Optimisation</p>
-<p align="center"><img src="https://img.shields.io/badge/Python-6B0F2B?style=for-the-badge&logo=python&logoColor=white"/><img src="https://img.shields.io/badge/Monte%20Carlo-50%20Worlds-6B0F2B?style=for-the-badge"/><img src="https://img.shields.io/badge/Sharpe-%2B0.09-6B0F2B?style=for-the-badge"/></p>
+# Halal Quant: An Interest-Free, Shariah-Screened Portfolio System
 
-## Overview
-Long-only, unlevered portfolio system for investors who cannot use interest, leverage, or short selling. It combines Shariah screening, Bayesian factor shrinkage, HMM regime filtering, Ledoit-Wolf risk estimation, and accelerated projected-gradient optimisation.
+**Bayesian Shrinkage, Regime Filtering and Accelerated Gradient Optimisation**
 
-## Flow
+**Authors:** Mohammed Naief Abdul Kareem, Mohammed Rayyan Abdul Moiz, Maheen, Zuha Maryam
+
+## Abstract
+
+Investors who follow Islamic law cannot borrow at interest, sell short, or earn interest on cash. This paper builds a long-only, unlevered portfolio system combining Shariah screening, Bayesian shrinkage of factor premia, a hidden-Markov regime filter, Ledoit-Wolf risk estimation, and an accelerated projected-gradient optimiser. The system is evaluated through Monte Carlo simulation across 50 simulated markets.
+
+## Problem
+
+Most quantitative portfolio methods assume leverage, short selling, and interest-bearing cash. These assumptions do not work for Shariah-compliant investors.
+
+## Research Gap
+
+Existing research usually studies Shariah screening, factor investing, regime detection, or portfolio optimisation separately. There is limited work testing whether these methods still work together under interest-free, long-only, and unlevered constraints, especially using simulated markets where the true factor premia are known.
+
+## Objectives
+
+- Build a complete Shariah-screened portfolio system
+- Test whether Bayesian shrinkage recovers real factor premia
+- Check whether the system creates false alpha when no alpha exists
+- Compare performance against a halal equal-weight benchmark
+- Measure tail risk using Monte Carlo simulation
+
+## Methodology
+
 ```mermaid
 flowchart LR
-A[Market Data] --> B[Shariah Screening] --> C[Signals: Momentum + Quality]
-C --> D[Bayesian Shrinkage] --> E[HMM Regime Filter] --> F[Ledoit-Wolf Risk]
-F --> G[Projected Gradient Optimiser] --> H[Backtest + Monte Carlo]
+    A[Market Data] --> B[Shariah Screening]
+    B --> C[Momentum and Quality Signals]
+    C --> D[Bayesian Shrinkage]
+    D --> E[HMM Regime Filter]
+    E --> F[Ledoit-Wolf Risk Model]
+    F --> G[Accelerated Projected Gradient]
+    G --> H[Backtest and Monte Carlo]
+
+## Results
+
+![Halal Quant Results](assets/results.png)
+
+### Performance Across 50 Simulated Worlds
+
+| Strategy | Sharpe | CAGR | Max Drawdown | Turnover | Win Rate vs Halal-EW |
+|---|---:|---:|---:|---:|---:|
+| **HQ-Full** | **0.81** | **13.9%** | **-32.8%** | 1.9x | **70%** |
+| No-Bayes | 0.81 | 13.8% | -32.8% | 2.0x | 64% |
+| No-Regime | 0.79 | 13.7% | -32.3% | 1.4x | 66% |
+| Halal Equal Weight | 0.72 | 11.9% | -35.6% | 0.7x | - |
+| Conventional Equal Weight | 0.66 | 9.9% | -33.4% | 0.5x | 30% |
+
+### Interpretation
+
+- HQ-Full achieved a Sharpe ratio of **0.81**, compared with **0.72** for the halal equal-weight benchmark.
+- This is an improvement of approximately **+0.09 Sharpe**.
+- Maximum drawdown improved from **-35.6%** to **-32.8%**, a reduction of about **2.8 percentage points**.
+- HQ-Full outperformed the benchmark in **70% of the 50 simulated worlds**.
+- The paired Sharpe improvement was statistically significant (**p = 0.001**).
+- No individual component was independently significant, suggesting that the benefit came from the combined system rather than one single technique.
+- In the null-alpha world, the system did not produce spurious alpha.
+
+### Five-Year Monte Carlo Risk
+
+| Generator | Probability of Loss | Median Wealth | CVaR95 | Probability of Drawdown >30% |
+|---|---:|---:|---:|---:|
+| Gaussian | 19.7% | 1.41x | 38.0% | 45.6% |
+| Bootstrap | 21.6% | 1.39x | 42.9% | 56.2% |
+| HMM | 18.2% | 1.44x | 39.0% | 47.0% |
+
+> **Note:** All results are based on Monte Carlo simulation and do not establish live-market profitability.
