@@ -24,8 +24,6 @@ Existing research usually studies Shariah screening, factor investing, regime de
 - Compare performance against a halal equal-weight benchmark
 - Measure tail risk using Monte Carlo simulation
 
-
-
 ## Methodology
 
 ![System Architecture](assets/architecture.png)
@@ -39,21 +37,6 @@ Existing research usually studies Shariah screening, factor investing, regime de
 ### Performance Across 50 Simulated Worlds
 
 ![Results Across 50 Worlds](assets/results_50_worlds.png)
-
-### Five-Year Monte Carlo Risk
-
-![Monte Carlo Risk](assets/monte_carlo.png)
-
-## Results
-![System Architecture](assets/architecture.png)
-
-![Wealth and Drawdown](assets/wealth_drawdown.png)
-
-![Results Across 50 Worlds](assets/results_50_worlds.png)
-
-![Monte Carlo Risk](assets/monte_carlo.png)
-
-### Performance Across 50 Simulated Worlds
 
 | Strategy | Sharpe | CAGR | Max Drawdown | Turnover | Win Rate vs Halal-EW |
 |---|---:|---:|---:|---:|---:|
@@ -75,6 +58,8 @@ Existing research usually studies Shariah screening, factor investing, regime de
 
 ### Five-Year Monte Carlo Risk
 
+![Monte Carlo Risk](assets/monte_carlo.png)
+
 | Generator | Probability of Loss | Median Wealth | CVaR95 | Probability of Drawdown >30% |
 |---|---:|---:|---:|---:|
 | Gaussian | 19.7% | 1.41x | 38.0% | 45.6% |
@@ -83,4 +68,20 @@ Existing research usually studies Shariah screening, factor investing, regime de
 
 > **Note:** All results are based on Monte Carlo simulation and do not establish live-market profitability.
 
- based on Monte Carlo simulation and do not establish live-market profitability.
+## Limitations
+
+- All performance results are simulated.
+- No licensed point-in-time real market data was used.
+- Results do not prove live-market profitability.
+- Shariah screening rules require review by qualified scholars.
+
+## Future Work
+
+- Validation using real market data
+- Sukuk and currency modelling
+- Multi-factor Bayesian models
+- Independent Shariah-board review
+
+## Keywords
+
+Islamic Finance, Halal Investing, Bayesian Shrinkage, Hidden Markov Model, Monte Carlo Simulation, Portfolio Optimisation
