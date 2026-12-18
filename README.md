@@ -24,7 +24,7 @@ Existing research usually studies Shariah screening, factor investing, regime de
 - Compare performance against a halal equal-weight benchmark
 - Measure tail risk using Monte Carlo simulation
 
-## Methodology
+  ## Methodology
 
 ```mermaid
 flowchart LR
@@ -35,6 +35,7 @@ flowchart LR
     E --> F[Ledoit-Wolf Risk Model]
     F --> G[Accelerated Projected Gradient]
     G --> H[Backtest and Monte Carlo]
+```
 
 ## Results
 
@@ -69,3 +70,5 @@ flowchart LR
 | HMM | 18.2% | 1.44x | 39.0% | 47.0% |
 
 > **Note:** All results are based on Monte Carlo simulation and do not establish live-market profitability.
+
+ based on Monte Carlo simulation and do not establish live-market profitability.
