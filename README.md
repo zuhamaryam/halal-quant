@@ -24,7 +24,7 @@ Existing research usually studies Shariah screening, factor investing, regime de
 - Compare performance against a halal equal-weight benchmark
 - Measure tail risk using Monte Carlo simulation
 
-  ## Methodology
+
 
 ## Methodology
 
@@ -45,8 +45,13 @@ Existing research usually studies Shariah screening, factor investing, regime de
 ![Monte Carlo Risk](assets/monte_carlo.png)
 
 ## Results
+![System Architecture](assets/architecture.png)
 
-![Halal Quant Results](assets/results.png)
+![Wealth and Drawdown](assets/wealth_drawdown.png)
+
+![Results Across 50 Worlds](assets/results_50_worlds.png)
+
+![Monte Carlo Risk](assets/monte_carlo.png)
 
 ### Performance Across 50 Simulated Worlds
 
