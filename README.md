@@ -62,7 +62,7 @@ Existing research usually studies Shariah screening, factor investing, regime de
 
 ### Five-Year Monte Carlo Risk
 
-![Monte Carlo Risk](assets/monte_carlo.png)
+![Monte Carlo Risk](assets/assets%20monte_carlo.png.jpeg)
 
 | Generator | Probability of Loss | Median Wealth | CVaR95 | Probability of Drawdown >30% |
 |---|---:|---:|---:|---:|
