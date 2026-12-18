@@ -26,16 +26,23 @@ Existing research usually studies Shariah screening, factor investing, regime de
 
   ## Methodology
 
-```mermaid
-flowchart LR
-    A[Market Data] --> B[Shariah Screening]
-    B --> C[Momentum and Quality Signals]
-    C --> D[Bayesian Shrinkage]
-    D --> E[HMM Regime Filter]
-    E --> F[Ledoit-Wolf Risk Model]
-    F --> G[Accelerated Projected Gradient]
-    G --> H[Backtest and Monte Carlo]
-```
+## Methodology
+
+![System Architecture](assets architecture.png)
+
+## Results
+
+### Out-of-Sample Wealth and Drawdown
+
+![Wealth and Drawdown](assets wealth_drawdown.png)
+
+### Performance Across 50 Simulated Worlds
+
+![Results Across 50 Worlds](assets/results_50_worlds.png)
+
+### Five-Year Monte Carlo Risk
+
+![Monte Carlo Risk](assets/monte_carlo.png)
 
 ## Results
 
