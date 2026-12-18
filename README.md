@@ -28,13 +28,13 @@ Existing research usually studies Shariah screening, factor investing, regime de
 
 ## Methodology
 
-![System Architecture](assets architecture.png)
+![System Architecture](assets/architecture.png)
 
 ## Results
 
 ### Out-of-Sample Wealth and Drawdown
 
-![Wealth and Drawdown](assets wealth_drawdown.png)
+![Wealth and Drawdown](assets/wealth_drawdown.png)
 
 ### Performance Across 50 Simulated Worlds
 
