@@ -26,21 +26,22 @@ Existing research usually studies Shariah screening, factor investing, regime de
 
 ## Methodology
 
-![System Architecture](https://raw.githubusercontent.com/zuhamaryam/zuhamaryam/main/assets/architecture.png)
+![System Architecture](assets/assets%20architecture.png.jpeg)
 
 ## Results
 
 ### Out-of-Sample Wealth and Drawdown
 
-![Wealth and Drawdown](https://raw.githubusercontent.com/zuhamaryam/zuhamaryam/main/assets/wealth_drawdown.png)
+![Wealth and Drawdown](assets/assets%20wealth_drawdown.png.jpeg)
 
 ### Performance Across 50 Simulated Worlds
 
-![Results Across 50 Worlds](https://raw.githubusercontent.com/zuhamaryam/zuhamaryam/main/assets/results_50_worlds.png)
+![Results Across 50 Worlds](assets/assets%20results_50_worlds.png.jpeg)
 
 ### Five-Year Monte Carlo Risk
 
-![Monte Carlo Risk](https://raw.githubusercontent.com/zuhamaryam/zuhamaryam/main/assets/monte_carlo.png)
+![Monte Carlo Risk](assets/assets%20monte_carlo.png.jpeg)
+
 | Strategy | Sharpe | CAGR | Max Drawdown | Turnover | Win Rate vs Halal-EW |
 |---|---:|---:|---:|---:|---:|
 | **HQ-Full** | **0.81** | **13.9%** | **-32.8%** | 1.9x | **70%** |
